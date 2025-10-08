@@ -1,0 +1,12 @@
+Plotted to 'C:\Users\midhu\OneDrive\Documents\PCB_design\Servo_Tester\Servo_Tester-backups\Gerber_ST\Servo_Tester-F_Cu.gbr'.
+Plotted to 'C:\Users\midhu\OneDrive\Documents\PCB_design\Servo_Tester\Servo_Tester-backups\Gerber_ST\Servo_Tester-B_Cu.gbr'.
+Plotted to 'C:\Users\midhu\OneDrive\Documents\PCB_design\Servo_Tester\Servo_Tester-backups\Gerber_ST\Servo_Tester-F_Paste.gbr'.
+Plotted to 'C:\Users\midhu\OneDrive\Documents\PCB_design\Servo_Tester\Servo_Tester-backups\Gerber_ST\Servo_Tester-B_Paste.gbr'.
+Plotted to 'C:\Users\midhu\OneDrive\Documents\PCB_design\Servo_Tester\Servo_Tester-backups\Gerber_ST\Servo_Tester-F_Silkscreen.gbr'.
+Plotted to 'C:\Users\midhu\OneDrive\Documents\PCB_design\Servo_Tester\Servo_Tester-backups\Gerber_ST\Servo_Tester-B_Silkscreen.gbr'.
+Plotted to 'C:\Users\midhu\OneDrive\Documents\PCB_design\Servo_Tester\Servo_Tester-backups\Gerber_ST\Servo_Tester-F_Mask.gbr'.
+Plotted to 'C:\Users\midhu\OneDrive\Documents\PCB_design\Servo_Tester\Servo_Tester-backups\Gerber_ST\Servo_Tester-B_Mask.gbr'.
+Plotted to 'C:\Users\midhu\OneDrive\Documents\PCB_design\Servo_Tester\Servo_Tester-backups\Gerber_ST\Servo_Tester-Edge_Cuts.gbr'.
+Created Gerber job file 'C:\Users\midhu\OneDrive\Documents\PCB_design\Servo_Tester\Servo_Tester-backups\Gerber_ST\Servo_Tester-job.gbrjob'.
+Info: Done.
+Info: Done.
