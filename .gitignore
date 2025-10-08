@@ -1,0 +1,41 @@
+# KiCad temporary files
+*.bak
+*.bck
+*.tmp
+*.kicad_prl
+*.kicad_sch-bak
+*.kicad_pcb-bak
+*.dcm
+*.net
+*.xml
+
+# Backup & autosave
+*.save
+*.autosave
+*.swp
+*~
+
+# Output exports
+*.zip
+*.tar.gz
+*.pdf
+*.csv
+*.png
+*.svg
+*.step
+*.stp
+*.3dshapes/
+
+# Simulation and logs
+*.spice
+*.raw
+*.out
+*.log
+
+# System files
+.DS_Store
+Thumbs.db
+
+# VS Code and IDE
+.vscode/
+.idea/
